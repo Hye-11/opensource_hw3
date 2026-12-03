@@ -1,0 +1,7 @@
+# Private files
+private.sh
+.env
+
+# VIM temporary files
+*.swp
+*.swo
